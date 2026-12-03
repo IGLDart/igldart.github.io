@@ -1,0 +1,10 @@
+INDYWIDUALNA GORZOWSKA LIGA DARTA — 1.0
+1. Na GitHub.com utwórz publiczne repozytorium np. igld.
+2. Add file > Upload files: wgraj index.html, style.css, script.js, results.json.
+3. Commit changes. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Po publikacji adres pojawi się w Settings > Pages.
+5. Aktualizuj tylko results.json. Nazwy zmieniaj w players, zachowując identyfikatory.
+6. Przykład pierwszego meczu: "matches": [{"a":1,"b":2,"sa":10,"sb":7}]. Nie wpisuj przykładu jako rzeczywistego wyniku. Dodawaj kolejne mecze na końcu listy, poprawki w istniejącym wpisie. Pole updated może zawierać datę aktualizacji jako tekst.
+7. Przy aktualizacji ze zdjęcia prześlij ChatGPT aktualny results.json oraz zdjęcie. Zweryfikuj odczyt przed publikacją. Podmień plik w repozytorium i zatwierdź zmianę.
+8. Lokalny podgląd: w katalogu strony uruchom python -m http.server 8000 i otwórz http://localhost:8000. Samo otwarcie HTML z dysku może blokować pobieranie JSON.
+Dane w publicznym repozytorium są publiczne. Nie umieszczaj danych prywatnych.

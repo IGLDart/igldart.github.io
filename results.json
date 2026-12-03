@@ -1,0 +1,86 @@
+{
+  "updated": null,
+  "players": [
+    {
+      "id": 1,
+      "name": "Zawodnik 01"
+    },
+    {
+      "id": 2,
+      "name": "Zawodnik 02"
+    },
+    {
+      "id": 3,
+      "name": "Zawodnik 03"
+    },
+    {
+      "id": 4,
+      "name": "Zawodnik 04"
+    },
+    {
+      "id": 5,
+      "name": "Zawodnik 05"
+    },
+    {
+      "id": 6,
+      "name": "Zawodnik 06"
+    },
+    {
+      "id": 7,
+      "name": "Zawodnik 07"
+    },
+    {
+      "id": 8,
+      "name": "Zawodnik 08"
+    },
+    {
+      "id": 9,
+      "name": "Zawodnik 09"
+    },
+    {
+      "id": 10,
+      "name": "Zawodnik 10"
+    },
+    {
+      "id": 11,
+      "name": "Zawodnik 11"
+    },
+    {
+      "id": 12,
+      "name": "Zawodnik 12"
+    },
+    {
+      "id": 13,
+      "name": "Zawodnik 13"
+    },
+    {
+      "id": 14,
+      "name": "Zawodnik 14"
+    },
+    {
+      "id": 15,
+      "name": "Zawodnik 15"
+    },
+    {
+      "id": 16,
+      "name": "Zawodnik 16"
+    },
+    {
+      "id": 17,
+      "name": "Zawodnik 17"
+    },
+    {
+      "id": 18,
+      "name": "Zawodnik 18"
+    },
+    {
+      "id": 19,
+      "name": "Zawodnik 19"
+    },
+    {
+      "id": 20,
+      "name": "Zawodnik 20"
+    }
+  ],
+  "matches": []
+}
